@@ -2,3 +2,4 @@
 1-listit: Displays the contents list of the current directory.
 4-listmorefiles: Displays current directory contents, including hidden files, in long format.
 5-listfilesdigitonly: Displays current directory contents in long format with numeric user and group IDs, including hidden files.
+6-firstdirectory: Creates a directory named my_first_directory in /tmp/.
