@@ -9,3 +9,6 @@
 9-firstdirdeletion: Deletes the my_first_directory directory from /tmp.
 9-firstdirdeletion: Deletes the my_first_directory directory from /tmp.
 10-back: Changes the working directory to the previous one.
+11-lists: Lists all files (including hidden) in ., .., and /boot in long format.
+11-lists: Lists all files (including hidden) in ., .., and /boot in long format.
+11-lists: Lists all files (including hidden) in ., .., and /boot in long format.
